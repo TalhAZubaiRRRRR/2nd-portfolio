@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.font-open-sans{
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  
+}
+header{
+    background-image: url(images/banner/banner1.png);
+    width: 1600px;
+    height: 808px;
+    padding-top: 216px;
+    padding-right: 230px;
+    padding-bottom: 116px;
+    padding-left: 845px;
+    text-align: right;
+    
+}
+/* duplicate dising */
+.btn{
+  width: 160px;
+  height: 64px;
+  border: none;
+  border-radius: 5px;
+  color:white ;
+  background-color: orange;
+  margin-top: 32px;
+  cursor: pointer;
+  font-size: 20px;
+  
+  
+}
+
+
+
+
+
+
+
+#bodyy{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+#bodyy .body .text h1{
+  font-size: 65px;
+  font-weight: bold;
+  color: #151414;
+  margin-bottom: 24px;
+    
+
+
+}    
+#bodyy .body .text p{
+    text-align: right;
+    font-size: 16;
+    line-height: 26px;
+    
+    
+}
